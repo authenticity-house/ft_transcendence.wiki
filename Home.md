@@ -1,5 +1,3 @@
-
-
 <div align="center">
    <img width="400" alt="logo" src="https://github.com/authenticity-house/ft_transcendence/blob/main/FE/public/image/logo.svg">
    <h1>🏓 온라인 PONG 게임 서비스</h1>
@@ -15,6 +13,21 @@
 [![Product Backlog][product_backlog_img]][product_backlog_url]
 [![Wiki][repo_wiki_img]][repo_wiki_url]
 </div>
+
+<br>
+
+## ⚒️  기술 스택 
+
+| 분류 | 기술 |
+| ---- | ---- |
+| 프론트엔드 | ![JavaScript][js-url] ![Bootstrap][bootstrap-url] ![Three.js][threejs-url] |
+| 백엔드 | ![Python][python-url] ![Django][django-url] ![PostgreSQL][postgres-url] |
+| 배포 | ![Docker][docker-url] ![Nginx][nginx-url] |
+| 협업 도구 | ![GitHub][github-url] ![Discord][discord-url] ![Notion][notion-url] |
+| 디자인 | ![Figma][figma-url] |
+
+<br>
+
 
 ## 주요 기능
 
@@ -74,3 +87,18 @@ https://github.com/authenticity-house/ft_transcendence/assets/44529556/30432738-
 [repo_wiki_url]: https://github.com/authenticity-house/ft_transcendence/wiki
 
 [user_dashboard_video]: https://github.com/authenticity-house/ft_transcendence/assets/44529556/30432738-f033-4840-8bfa-e79002be6e6b
+
+<!-- tech stack logo links -->
+
+[js-url]: https://img.shields.io/badge/JavaScript-%23323330?style=flat-square&logo=JavaScript&logoColor=%23F7DF1E
+[bootstrap-url]: https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=Bootstrap&logoColor=white
+[threejs-url]: https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=Three.js&logoColor=white
+[python-url]: https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white
+[django-url]: https://img.shields.io/badge/Django-092E20?style=flat-square&logo=Django&logoColor=white
+[postgres-url]: https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=flat-square&logo=PostgreSQL&logoColor=white
+[docker-url]: https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white
+[nginx-url]: https://img.shields.io/badge/Nginx-014532?style=flat-square&logo=Nginx&logoColor=009639&
+[github-url]: https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=GitHub&logoColor=white
+[discord-url]: https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=Discord&logoColor=white
+[notion-url]: https://img.shields.io/badge/Notion-000000?style=flat-square&logo=Notion
+[figma-url]: https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=Figma&logoColor=ffffff
