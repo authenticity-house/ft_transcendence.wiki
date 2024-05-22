@@ -21,7 +21,7 @@
 | 분류 | 기술 |
 | ---- | ---- |
 | 프론트엔드 | ![JavaScript][js-url] ![Bootstrap][bootstrap-url] ![Three.js][threejs-url] |
-| 백엔드 | ![Python][python-url] ![Django][django-url] ![PostgreSQL][postgres-url] |
+| 백엔드 / 게임 | ![Python][python-url] ![Django][django-url] ![PostgreSQL][postgres-url] |
 | 배포 | ![Docker][docker-url] ![Nginx][nginx-url] |
 | 협업 도구 | ![GitHub][github-url] ![Discord][discord-url] ![Notion][notion-url] |
 | 디자인 | ![Figma][figma-url] |
