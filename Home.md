@@ -2,8 +2,8 @@
    <img width="400" alt="logo" src="https://github.com/authenticity-house/ft_transcendence/blob/main/FE/public/image/logo.svg">
    <h1>🏓 온라인 PONG 게임 서비스</h1>
 <p>
-  프로젝트 간단 요약 <br>
-  게임 실제로 동작하는 gif 추가하기!
+  하나의 화면에서 하나의 키보드로 즐길 수 있는 로컬모드, <br> 여러 PC로 진행 가능한 온라인 모드를 통해 PONG 게임을 즐길 수 있어요! <br>
+  (게임 실제로 동작하는 gif 추가하기!)
 </p>
 
 <br>
